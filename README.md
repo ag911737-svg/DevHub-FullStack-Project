@@ -1,7 +1,7 @@
 # DevHub — Full Stack Developer Community Platform
 
 **Aman Kumar Gupta** · Roll No. **202410101150201**  
-**Department:** Database Management System
+**Department:** B.tech CS (DS+AI)
 
 DevHub is a responsive full-stack web application where developers can create an account, publish projects, explore community work and leave feedback through comments.
 
