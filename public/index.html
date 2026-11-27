@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="DevHub — a community space to showcase projects and connect with developers.">
+  <title>DevHub — Build. Share. Grow.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <nav class="nav wrap">
+    <a class="brand" href="#"><span class="brand-mark">⌘</span> DevHub</a>
+    <div class="nav-links"><a href="#features">Features</a><a href="#projects">Explore</a><a href="#about">About</a></div>
+    <div class="nav-actions"><button class="btn btn-ghost" id="loginOpen">Log in</button><button class="btn btn-primary" id="registerOpen">Get started <span>↗</span></button><button class="avatar hidden" id="userMenu" aria-label="Account menu">A</button></div>
+  </nav>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> THE DEVELOPER COMMUNITY</div>
+        <h1>Build something<br><span class="gradient-text">worth sharing.</span></h1>
+        <p class="hero-lead">A home for your ideas, projects, and next big collaboration. Show what you build and discover what others are creating.</p>
+        <div class="hero-actions"><a class="btn btn-primary btn-large" href="#projects">Explore projects <span>→</span></a><button class="btn btn-outline btn-large" id="heroJoin">Join the community</button></div>
+        <div class="hero-proof"><div class="proof-avatars"><i>AK</i><i>JS</i><i>MK</i><i>+</i></div><span>Made for curious minds and builders.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative developer dashboard illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="code-window">
+          <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>your-next-idea.js</span><b>•••</b></div>
+          <div class="code-lines"><p><span class="muted">01</span> <span class="pink">const</span> <span class="blue">future</span> = {</p><p><span class="muted">02</span> &nbsp; creativity: <span class="green">"limitless"</span>,</p><p><span class="muted">03</span> &nbsp; community: <span class="green">"open"</span>,</p><p><span class="muted">04</span> &nbsp; ideas: <span class="orange">∞</span></p><p><span class="muted">05</span> };</p><p class="code-comment"><span class="muted">06</span> // make it happen ✦</p></div>
+          <div class="window-footer"><span><i class="status-dot"></i> All systems go</span><span>DEVHUB / 001</span></div>
+        </div>
+        <div class="float-card float-top"><span class="float-icon">✦</span><div><b>Share your work</b><small>Let ideas travel further</small></div></div>
+        <div class="float-card float-bottom"><span class="float-icon violet">↗</span><div><b>Grow together</b><small>Learn from the community</small></div></div>
+        <div class="hero-glow"></div>
+      </div>
+    </section>
+
+    <section class="stats wrap"><div><strong>01</strong><span>One place for your projects</span></div><div><strong>∞</strong><span>Ideas to explore</span></div><div><strong>24/7</strong><span>Build at your own pace</span></div></section>
+
+    <section class="section wrap" id="features">
+      <div class="section-heading"><div><div class="eyebrow">WHY DEVHUB</div><h2>Everything starts with<br><span class="gradient-text">a good idea.</span></h2></div><p>From first prototype to polished portfolio, DevHub gives your work a place to be seen.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon blue-bg">▦</div><h3>Showcase projects</h3><p>Publish a project with its story, tech stack, and live link.</p><span class="feature-number">01 / CREATE</span></article>
+        <article class="feature-card"><div class="feature-icon purple-bg">⌘</div><h3>Meet the makers</h3><p>Discover what other developers are building and learn from their approach.</p><span class="feature-number">02 / DISCOVER</span></article>
+        <article class="feature-card"><div class="feature-icon green-bg">↗</div><h3>Start conversations</h3><p>Leave comments, exchange feedback, and turn inspiration into collaboration.</p><span class="feature-number">03 / CONNECT</span></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects"><div class="wrap">
+      <div class="section-heading projects-heading"><div><div class="eyebrow">COMMUNITY SHOWCASE</div><h2>Made by builders<span class="gradient-text">.</span></h2></div><div class="project-tools"><span id="projectCount">Latest projects</span><button class="btn btn-primary" id="addProject">＋ Add a project</button></div></div>
+      <div class="project-grid" id="projectGrid"><div class="loading-card">Loading community projects…</div></div>
+    </div></section>
+
+    <section class="cta wrap" id="about"><div><div class="eyebrow">YOUR NEXT CHAPTER</div><h2>Don't just build it.<br><span class="gradient-text">Put it out there.</span></h2><p>Create an account and give your next idea a place to grow.</p></div><button class="btn btn-primary btn-large" id="ctaJoin">Create your free account <span>→</span></button></section>
+  </main>
+
+  <footer class="footer wrap"><a class="brand" href="#"><span class="brand-mark">⌘</span> DevHub</a><span>Designed to help ideas find their people.</span><span>© <span id="year"></span> DevHub</span></footer>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="eyebrow">WELCOME TO DEVHUB</div><h2 id="modalTitle">Make room for ideas.</h2><p class="modal-sub" id="modalSub">Sign in to continue your journey.</p><form id="authForm"><label id="nameLabel" class="hidden">Your name<input name="name" autocomplete="name" placeholder="e.g. Aman Kumar"></label><label>Email address<input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label><label>Password<input name="password" type="password" required minlength="8" autocomplete="current-password" placeholder="At least 8 characters"></label><p class="form-error" id="authError"></p><button class="btn btn-primary btn-full" type="submit" id="authSubmit">Log in</button></form><p class="switch-auth" id="authSwitch">New here? <button type="button">Create an account</button></p></section></div>
+
+  <div class="modal-backdrop hidden" id="projectBackdrop"><section class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle"><button class="modal-close" id="projectClose" aria-label="Close">×</button><div class="eyebrow">ADD TO THE SHOWCASE</div><h2 id="projectModalTitle">What are you building?</h2><p class="modal-sub">Share a little about your latest work.</p><form id="projectForm"><label>Project title<input name="title" required maxlength="80" placeholder="e.g. Smart Study Planner"></label><label>Short description<textarea name="description" required maxlength="500" rows="3" placeholder="What does it do, and why did you build it?"></textarea></label><label>Technologies <small>(comma separated)</small><input name="tech" placeholder="React, Node.js, MongoDB"></label><label>Project link <small>(optional)</small><input name="link" type="url" placeholder="https://github.com/you/project"></label><p class="form-error" id="projectError"></p><button class="btn btn-primary btn-full" type="submit">Publish project ↗</button></form></section></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body></html>
